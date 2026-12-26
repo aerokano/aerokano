@@ -7,8 +7,8 @@
   </defs>
 
   <!-- Cyanotype paper -->
-  <rect width="100%" height="100%" fill="#0b2418" rx="14" ry="14"/>
-  <rect width="100%" height="100%" fill="url(#bp-skills-grid)" rx="14" ry="14"/>
+  <rect width="800" height="210" fill="#0b2418" rx="14" ry="14"/>
+  <rect width="800" height="210" fill="url(#bp-skills-grid)" rx="14" ry="14"/>
 
   <!-- Sheet border + corner registration marks -->
   <rect x="24" y="24" width="752" height="162" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.35"/>
@@ -31,46 +31,26 @@
 
   <!-- Title strip -->
   <line x1="32" y1="52" x2="768" y2="52" stroke="#7d9fc4" stroke-width="0.6" stroke-opacity="0.55"/>
-  <text x="38" y="46" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2.2">PARTS LIST — DEVELOPMENT STACK</text>
-  <text x="762" y="46" text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">SHEET 03 / 05 · QTY 05</text>
+  <text x="38" y="46" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2.2">PARTS LIST — TOOLS &amp; LEARNING</text>
+  <text x="762" y="46" text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">SHEET 03 / 05 · QTY 08</text>
 
   <!-- BOM table -->
   <g>
     <text x="42" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REF</text>
-    <text x="72" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">DESIGNATION</text>
+    <text x="72" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">PROJECT TOOLS</text>
     <line x1="36" y1="88" x2="391" y2="88" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.55"/>
   </g>
   <g>
     <text x="415" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REF</text>
-    <text x="445" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">DESIGNATION</text>
+    <text x="445" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">LEARNING</text>
     <line x1="409" y1="88" x2="764" y2="88" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.55"/>
   </g>
-  <g>
-        <line x1="30" y1="102" x2="34" y2="102" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
-        <text x="42" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">01</text>
-        <text x="72" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.8">PYTHON</text>
-      </g>
-      <g>
-        <line x1="30" y1="120" x2="34" y2="120" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
-        <text x="42" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">02</text>
-        <text x="72" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.8">FASTAPI</text>
-      </g>
-      <g>
-        <line x1="30" y1="138" x2="34" y2="138" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
-        <text x="42" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">03</text>
-        <text x="72" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.8">SOLIDWORKS</text>
-      </g>
-  <g>
-        <line x1="403" y1="102" x2="407" y2="102" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
-        <text x="415" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">04</text>
-        <text x="445" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.8">MATLAB</text>
-      </g>
-      <g>
-        <line x1="403" y1="120" x2="407" y2="120" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
-        <text x="415" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">05</text>
-        <text x="445" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.8">PX4</text>
-      </g>
-  
-
-
+  <path d="M30 102h4" stroke="#dae6da"/><text x="42" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">01</text><text x="72" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">PYTHON</text>
+<path d="M30 120h4" stroke="#dae6da"/><text x="42" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">02</text><text x="72" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">FASTAPI</text>
+<path d="M30 138h4" stroke="#dae6da"/><text x="42" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">03</text><text x="72" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">POSTGRESQL</text>
+<path d="M30 156h4" stroke="#dae6da"/><text x="42" y="160" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">04</text><text x="72" y="160" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">DOCKER COMPOSE</text>
+<path d="M30 174h4" stroke="#dae6da"/><text x="42" y="178" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">05</text><text x="72" y="178" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">GIT / GITHUB</text>
+<path d="M403 102h4" stroke="#dae6da"/><text x="415" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">06</text><text x="445" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">MATLAB</text>
+<path d="M403 120h4" stroke="#dae6da"/><text x="415" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">07</text><text x="445" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">SIMULINK</text>
+<path d="M403 138h4" stroke="#dae6da"/><text x="415" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">08</text><text x="445" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">SOLIDWORKS</text>
 </svg>

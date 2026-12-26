@@ -2,14 +2,14 @@
 <title>Rakan Alshehri · Aerospace Engineering Student</title>
 <defs>
     <linearGradient id="bp-paper-2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#f5f9f6" stop-opacity="0.94"/>
-      <stop offset="100%" stop-color="#f5f9f6" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#0b2418" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0b2418" stop-opacity="1"/>
     </linearGradient>
     <pattern id="bp-grid-2" x="24" y="24" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#8fb6a4" stroke-width="0.5" stroke-opacity="0.22"/>
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#639388" stroke-width="0.5" stroke-opacity="0.22"/>
     </pattern>
     <pattern id="bp-grid-major-2" x="24" y="24" width="100" height="100" patternUnits="userSpaceOnUse">
-      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#8fb6a4" stroke-width="0.75" stroke-opacity="0.32"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#639388" stroke-width="0.75" stroke-opacity="0.32"/>
     </pattern>
   </defs>
 
@@ -20,29 +20,29 @@
   <rect x="24" y="24" width="752" height="248" fill="url(#bp-grid-major-2)"/>
 
   <!-- Sheet border + corner registration marks -->
-  <rect x="24" y="24" width="752" height="248" fill="none" stroke="#82a894" stroke-width="1" stroke-opacity="0.7"/>
+  <rect x="24" y="24" width="752" height="248" fill="none" stroke="#78998b" stroke-width="1" stroke-opacity="0.7"/>
   <g>
-    <line x1="19" y1="24" x2="29" y2="24" stroke="#82a894" stroke-width="1"/>
-    <line x1="24" y1="19" x2="24" y2="29" stroke="#82a894" stroke-width="1"/>
+    <line x1="19" y1="24" x2="29" y2="24" stroke="#78998b" stroke-width="1"/>
+    <line x1="24" y1="19" x2="24" y2="29" stroke="#78998b" stroke-width="1"/>
   </g>
   <g>
-    <line x1="771" y1="24" x2="781" y2="24" stroke="#82a894" stroke-width="1"/>
-    <line x1="776" y1="19" x2="776" y2="29" stroke="#82a894" stroke-width="1"/>
+    <line x1="771" y1="24" x2="781" y2="24" stroke="#78998b" stroke-width="1"/>
+    <line x1="776" y1="19" x2="776" y2="29" stroke="#78998b" stroke-width="1"/>
   </g>
   <g>
-    <line x1="19" y1="272" x2="29" y2="272" stroke="#82a894" stroke-width="1"/>
-    <line x1="24" y1="267" x2="24" y2="277" stroke="#82a894" stroke-width="1"/>
+    <line x1="19" y1="272" x2="29" y2="272" stroke="#78998b" stroke-width="1"/>
+    <line x1="24" y1="267" x2="24" y2="277" stroke="#78998b" stroke-width="1"/>
   </g>
   <g>
-    <line x1="771" y1="272" x2="781" y2="272" stroke="#82a894" stroke-width="1"/>
-    <line x1="776" y1="267" x2="776" y2="277" stroke="#82a894" stroke-width="1"/>
+    <line x1="771" y1="272" x2="781" y2="272" stroke="#78998b" stroke-width="1"/>
+    <line x1="776" y1="267" x2="776" y2="277" stroke="#78998b" stroke-width="1"/>
   </g>
 
-  <text x="44" y="51" fill="#176346" font-family="Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.4">FIG. 01   /   CONTROL LOOP</text><text x="635" y="51" fill="#176346" font-family="Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.4">@AERORAKAN</text><g transform="translate(16 26) scale(.8)"><circle cx="480" cy="104" r="67" fill="none" stroke="#DFE9E2" stroke-width="2"/>
-<circle cx="480" cy="104" r="39" fill="none" stroke="#DFE9E2" stroke-width="2"/>
-<path d="M120 108H257L279 83L296 126L321 108H415M545 108H643L673 94L704 115L724 108H840" fill="none" stroke="#176346" stroke-width="3" stroke-linecap="round"/>
-<path d="M120 108V167H840V108M840 108V47H120V108" fill="none" stroke="#C2D2C8" stroke-width="2" stroke-dasharray="6 8"/>
-<circle cx="120" cy="108" r="7" fill="#D3E7DA" stroke="#176346" stroke-width="2"/>
-<circle cx="840" cy="108" r="7" fill="#176346" stroke="none" stroke-width="1"/>
-<path d="M21 0 L-3 -6 L-13 -21 L-19 -21 L-14 -6 L-27 -5 L-34 -11 L-38 -11 L-35 0 L-38 11 L-34 11 L-27 5 L-14 6 L-19 21 L-13 21 L-3 6 Z" fill="#176346" transform="translate(480 96) rotate(-90) scale(.94)"/><circle cx="480" cy="104" r="50" fill="none" stroke="#176346" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 139"><animateTransform attributeName="transform" type="rotate" from="0 480 104" to="360 480 104" dur="12s" repeatCount="indefinite"/></circle></g><text x="400" y="211" fill="#202e28" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">Rakan Alshehri</text><text x="400" y="247" fill="#176346" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">Aerospace Engineering Student</text>
+  <text x="44" y="51" fill="#92dfbc" font-family="Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.4">FIG. 01   /   CONTROL LOOP</text><text x="635" y="51" fill="#92dfbc" font-family="Menlo, monospace" font-size="13" font-weight="500" letter-spacing="1.4">@AERORAKAN</text><g transform="translate(16 26) scale(.8)"><circle cx="480" cy="104" r="67" fill="none" stroke="#426956" stroke-width="2"/>
+<circle cx="480" cy="104" r="39" fill="none" stroke="#426956" stroke-width="2"/>
+<path d="M120 108H257L279 83L296 126L321 108H415M545 108H643L673 94L704 115L724 108H840" fill="none" stroke="#92dfbc" stroke-width="3" stroke-linecap="round"/>
+<path d="M120 108V167H840V108M840 108V47H120V108" fill="none" stroke="#638478" stroke-width="2" stroke-dasharray="6 8"/>
+<circle cx="120" cy="108" r="7" fill="#113b2a" stroke="#92dfbc" stroke-width="2"/>
+<circle cx="840" cy="108" r="7" fill="#92dfbc" stroke="none" stroke-width="1"/>
+<path d="M21 0 L-3 -6 L-13 -21 L-19 -21 L-14 -6 L-27 -5 L-34 -11 L-38 -11 L-35 0 L-38 11 L-34 11 L-27 5 L-14 6 L-19 21 L-13 21 L-3 6 Z" fill="#92dfbc" transform="translate(480 96) rotate(-90) scale(.94)"/><circle cx="480" cy="104" r="50" fill="none" stroke="#92dfbc" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 139"><animateTransform attributeName="transform" type="rotate" from="0 480 104" to="360 480 104" dur="12s" repeatCount="indefinite"/></circle></g><text x="400" y="211" fill="#f1ece1" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="1.1" text-anchor="middle">Rakan Alshehri</text><text x="400" y="236" fill="#ced3d2" fill-opacity=".72" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Aerospace Engineering Student</text>
 </svg>
