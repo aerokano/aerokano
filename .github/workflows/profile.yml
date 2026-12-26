@@ -1,0 +1,27 @@
+name: Render profile
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [profile.json, blueprint.tpl, render.py, .github/workflows/profile.yml]
+permissions:
+  contents: write
+concurrency: render-profile
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 render.py
+      - name: Save changed sheets only
+        run: |
+          git add README.md header.svg about.svg skills.svg gh-stats.svg footer.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Render profile from profile.json'
+          git push origin HEAD:main
