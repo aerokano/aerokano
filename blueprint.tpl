@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="406" viewBox="0 0 800 406">
   <title>$name · $title</title>
   <defs>
     <!-- Cyanotype paper: subtle vertical fall-off so the top reads slightly
@@ -56,8 +56,8 @@
 <circle cx="840" cy="108" r="7" fill="#b6c7bf" stroke="none" stroke-width="1"/>
 <path d="M21 0 L-3 -6 L-13 -21 L-19 -21 L-14 -6 L-27 -5 L-34 -11 L-38 -11 L-35 0 L-38 11 L-34 11 L-27 5 L-14 6 L-19 21 L-13 21 L-3 6 Z" fill="#f1ece1" transform="translate(480 96) rotate(-90) scale(.94)"/><circle cx="480" cy="104" r="50" fill="none" stroke="#b6c7bf" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 139"><animateTransform attributeName="transform" type="rotate" from="0 480 104" to="360 480 104" dur="12s" repeatCount="indefinite"/></circle></g>
   <text x="400" y="251" text-anchor="middle" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="27" font-weight="500" letter-spacing="2">$name</text>
-  <text x="750" y="330" text-anchor="end" fill="#d0d1d2" fill-opacity=".72" font-family="ui-monospace, monospace" font-size="15" letter-spacing=".7">$title</text>
-  <g transform="translate(50 301) scale(.064)" fill="#f1ece1" aria-label="Rakan">
+  <text x="732" y="318" text-anchor="end" fill="#d0d1d2" fill-opacity=".72" font-family="ui-monospace, monospace" font-size="15" letter-spacing=".7">$title</text>
+  <g transform="translate(68 283) scale(.080)" fill="#f1ece1" aria-label="Rakan">
     <path d="M0 0H94V352H372V259H186V0H465V94H279V165H465V446H0Z
              M187 468H280V561H187Z
              M0 655H372V561H465V748H0Z
