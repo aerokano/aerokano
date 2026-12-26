@@ -31,26 +31,25 @@
 
   <!-- Title strip -->
   <line x1="32" y1="52" x2="768" y2="52" stroke="#7d9fc4" stroke-width="0.6" stroke-opacity="0.55"/>
-  <text x="38" y="46" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2.2">PARTS LIST — TOOLS &amp; LEARNING</text>
-  <text x="762" y="46" text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">SHEET 03 / 05 · QTY 08</text>
+  <text x="38" y="46" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2.2">PARTS LIST — TOOLS &amp; SKILLS</text>
+  <text x="762" y="46" text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">SHEET 03 / 05 · QTY 07</text>
 
   <!-- BOM table -->
   <g>
     <text x="42" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REF</text>
-    <text x="72" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">PROJECT TOOLS</text>
+    <text x="72" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">CORE TOOLS</text>
     <line x1="36" y1="88" x2="391" y2="88" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.55"/>
   </g>
   <g>
     <text x="415" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REF</text>
-    <text x="445" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">LEARNING</text>
+    <text x="445" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">DEVELOPING</text>
     <line x1="409" y1="88" x2="764" y2="88" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.55"/>
   </g>
-  <path d="M30 102h4" stroke="#dae6da"/><text x="42" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">01</text><text x="72" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">PYTHON</text>
-<path d="M30 120h4" stroke="#dae6da"/><text x="42" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">02</text><text x="72" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">FASTAPI</text>
-<path d="M30 138h4" stroke="#dae6da"/><text x="42" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">03</text><text x="72" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">POSTGRESQL</text>
-<path d="M30 156h4" stroke="#dae6da"/><text x="42" y="160" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">04</text><text x="72" y="160" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">DOCKER COMPOSE</text>
-<path d="M30 174h4" stroke="#dae6da"/><text x="42" y="178" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">05</text><text x="72" y="178" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">ARDUPILOT</text>
-<path d="M403 102h4" stroke="#dae6da"/><text x="415" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">06</text><text x="445" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">MATLAB</text>
-<path d="M403 120h4" stroke="#dae6da"/><text x="415" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">07</text><text x="445" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">SIMULINK</text>
-<path d="M403 138h4" stroke="#dae6da"/><text x="415" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">08</text><text x="445" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">SOLIDWORKS</text>
+  <path d="M30 102h4" stroke="#dae6da"/><text x="42" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">01</text><text x="72" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">SOLIDWORKS</text>
+<path d="M30 120h4" stroke="#dae6da"/><text x="42" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">02</text><text x="72" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">MATLAB</text>
+<path d="M30 138h4" stroke="#dae6da"/><text x="42" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">03</text><text x="72" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">PYTHON</text>
+<path d="M403 102h4" stroke="#dae6da"/><text x="415" y="106" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">04</text><text x="445" y="106" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">GIT / GITHUB</text>
+<path d="M403 120h4" stroke="#dae6da"/><text x="415" y="124" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">05</text><text x="445" y="124" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">DOCKER</text>
+<path d="M403 138h4" stroke="#dae6da"/><text x="415" y="142" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">06</text><text x="445" y="142" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">FASTAPI</text>
+<path d="M403 156h4" stroke="#dae6da"/><text x="415" y="160" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing=".8">07</text><text x="445" y="160" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">SIMULINK</text>
 </svg>

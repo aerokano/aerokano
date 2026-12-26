@@ -103,10 +103,11 @@
     <rect x="504" y="57" width="81" height="14" fill="#0b2418" stroke="#f1ece1" stroke-width="1" stroke-opacity="0.7"/>
     <text x="544.5" y="67" text-anchor="middle" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">INTERESTS</text>
     <g>
-      <rect x="504" y="81" width="9" height="9" fill="#7d9fc4"/><text x="522" y="90" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">GUIDANCE</text>
-<rect x="504" y="102" width="9" height="9" fill="#7d9fc4"/><text x="522" y="111" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">NAVIGATION</text>
-<rect x="504" y="123" width="9" height="9" fill="#7d9fc4"/><text x="522" y="132" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">CONTROL</text>
-<rect x="504" y="144" width="9" height="9" fill="#7d9fc4"/><text x="522" y="153" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">FLIGHT SIMULATION</text>
+      <rect x="504" y="81" width="9" height="9" fill="#7d9fc4"/><text x="522" y="90" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">UAV DESIGN</text>
+<rect x="504" y="102" width="9" height="9" fill="#7d9fc4"/><text x="522" y="111" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">AUTONOMOUS FLIGHT</text>
+<rect x="504" y="123" width="9" height="9" fill="#7d9fc4"/><text x="522" y="132" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">FLIGHT DYNAMICS &amp; CONTROL</text>
+<rect x="504" y="144" width="9" height="9" fill="#7d9fc4"/><text x="522" y="153" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">TARGET TRACKING FOR UAVS</text>
+<rect x="504" y="165" width="9" height="9" fill="#7d9fc4"/><text x="522" y="174" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing=".8">FLIGHT SIMULATION</text>
 </g>
   </g>
 

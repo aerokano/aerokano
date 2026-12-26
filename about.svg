@@ -70,35 +70,26 @@
     </g>
   </g>
 
-  <!-- PROPERTIES panel (role / org / loc / type) -->
+  <!-- PROPERTIES panel (role / org / loc) -->
   <g>
     <rect x="492" y="64" width="272" height="164" fill="none" stroke="#f1ece1" stroke-width="1" stroke-opacity="0.7"/>
     <rect x="504" y="57" width="88" height="14" fill="#0b2418" stroke="#f1ece1" stroke-width="1" stroke-opacity="0.7"/>
     <text x="548" y="67" text-anchor="middle" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">PROPERTIES</text>
-    <g>
-      <text x="504" y="109.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">ROLE</text>
-      <text x="576" y="109.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">AEROSPACE STUDENT</text>
-      <line x1="500" y1="123" x2="756" y2="123" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.4"/>
-      <line x1="568" y1="88" x2="568" y2="123" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
+    <g font-family="ui-monospace, monospace">
+      <text x="502" y="85" fill="#7d9fc4" font-size="10" letter-spacing="1.4">ROLE</text>
+      <text x="502" y="103" fill="#f1ece1" font-size="12" letter-spacing=".7">AEROSPACE ENGINEERING STUDENT</text>
     </g>
-  <g>
-      <text x="504" y="144.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">ORG</text>
-      <text x="576" y="144.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">KAU</text>
-      <line x1="500" y1="158" x2="756" y2="158" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.4"/>
-      <line x1="568" y1="123" x2="568" y2="158" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
+    <path d="M500 115H756" stroke="#7d9fc4" stroke-opacity=".4" stroke-width=".5"/>
+    <g font-family="ui-monospace, monospace">
+      <text x="502" y="131" fill="#7d9fc4" font-size="10" letter-spacing="1.4">ORG</text>
+      <text x="502" y="149" fill="#f1ece1" font-size="12" letter-spacing=".7">KAU</text>
     </g>
-  <g>
-      <text x="504" y="179.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">LOC</text>
-      <text x="576" y="179.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">JED</text>
-      <line x1="500" y1="193" x2="756" y2="193" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.4"/>
-      <line x1="568" y1="158" x2="568" y2="193" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
+    <path d="M500 161H756" stroke="#7d9fc4" stroke-opacity=".4" stroke-width=".5"/>
+    <g font-family="ui-monospace, monospace">
+      <text x="502" y="177" fill="#7d9fc4" font-size="10" letter-spacing="1.4">LOC</text>
+      <text x="502" y="195" fill="#f1ece1" font-size="12" letter-spacing=".7">JEDDAH</text>
     </g>
-  <g>
-      <text x="504" y="214.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">TYPE</text>
-      <text x="576" y="214.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">PERSON</text>
-      
-      <line x1="568" y1="193" x2="568" y2="228" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
-    </g>
+
   </g>
 
   <!-- Title block -->
