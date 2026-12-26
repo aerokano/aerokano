@@ -1,15 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296">
-<title>Rakan Alshehri · Aerospace Engineering Student</title>
-<rect width="800" height="296" rx="7" fill="#222D3A"/>
-<path d="M240 30v10M256 30v5M272 30v5M288 30v5M304 30v5M320 30v10M336 30v5M352 30v5M368 30v5M384 30v5M400 30v10M416 30v5M432 30v5M448 30v5M464 30v5M480 30v10M496 30v5M512 30v5M528 30v5M544 30v5M560 30v10" stroke="#536678" stroke-width="1.5"/>
-<path d="M396 24h8l-4 6Z" fill="#9DE0C2"/>
-<text x="32" y="40" font-family="Menlo,monospace" font-size="11" letter-spacing="1.7" fill="#D6DBE1" opacity=".78">CONTROL LOOP</text>
-<text x="768" y="40" text-anchor="end" font-family="Menlo,monospace" font-size="11" letter-spacing="1.7" fill="#D6DBE1" opacity=".78">@AERORAKAN</text>
-<g transform="translate(16 29) scale(.8)"><circle cx="480" cy="104" r="67" fill="none" stroke="#536678" stroke-width="2"/>
-<circle cx="480" cy="104" r="39" fill="none" stroke="#536678" stroke-width="2"/>
-<path d="M120 108H257L279 83L296 126L321 108H415M545 108H643L673 94L704 115L724 108H840" fill="none" stroke="#9DE0C2" stroke-width="3" stroke-linecap="round"/>
-<path d="M120 108V167H840V108M840 108V47H120V108" fill="none" stroke="#536678" stroke-width="1.6" stroke-dasharray="4 9"/>
-<circle cx="120" cy="108" r="7" fill="#222D3A" stroke="#9DE0C2" stroke-width="2"/>
-<circle cx="840" cy="108" r="7" fill="#9DE0C2" stroke="none" stroke-width="1"/>
-<path d="M21 0 L-3 -6 L-13 -21 L-19 -21 L-14 -6 L-27 -5 L-34 -11 L-38 -11 L-35 0 L-38 11 L-34 11 L-27 5 L-14 6 L-19 21 L-13 21 L-3 6 Z" fill="#9DE0C2" transform="translate(480 96) rotate(-90) scale(.94)"/><circle cx="480" cy="104" r="50" fill="none" stroke="#9DE0C2" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 139"><animateTransform attributeName="transform" type="rotate" from="0 480 104" to="360 480 104" dur="12s" repeatCount="indefinite"/></circle></g><text x="400" y="217" fill="#F1ECE1" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="1.1" text-anchor="middle">Rakan Alshehri</text><text x="400" y="243" fill="#D6DBE1" fill-opacity=".72" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Aerospace Engineering Student</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <title>Rakan Alshehri · Aerospace Engineering Student</title>
+  <defs>
+    <!-- Cyanotype paper: subtle vertical fall-off so the top reads slightly
+         lighter than the bottom, like sun-bleached print. -->
+    <linearGradient id="bp-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171A1C" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#171A1C" stop-opacity="1"/>
+    </linearGradient>
+    <!-- Light grid (every 20px). Faint enough to read as paper texture and
+         not compete with foreground text. -->
+    <pattern id="bp-grid" x="24" y="24" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#839895" stroke-width="0.5" stroke-opacity="0.22"/>
+    </pattern>
+    <!-- Heavier grid every 100px (every 5 cells) for a "section line" feel. -->
+    <pattern id="bp-grid-major" x="24" y="24" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#839895" stroke-width="0.75" stroke-opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <!-- Paper -->
+  <rect width="800" height="300" fill="url(#bp-paper)" rx="4" ry="4"/>
+
+  <!-- Grid (clipped to inside the sheet border) -->
+  <rect x="24" y="24" width="752" height="252" fill="url(#bp-grid)"/>
+  <rect x="24" y="24" width="752" height="252" fill="url(#bp-grid-major)"/>
+
+  <!-- Sheet border + corner registration marks -->
+  <rect x="24" y="24" width="752" height="252" fill="none" stroke="#f1ece1" stroke-width="1" stroke-opacity="0.52"/>
+  <g>
+    <line x1="19" y1="24" x2="29" y2="24" stroke="#f1ece1" stroke-width="1"/>
+    <line x1="24" y1="19" x2="24" y2="29" stroke="#f1ece1" stroke-width="1"/>
+  </g>
+  <g>
+    <line x1="771" y1="24" x2="781" y2="24" stroke="#f1ece1" stroke-width="1"/>
+    <line x1="776" y1="19" x2="776" y2="29" stroke="#f1ece1" stroke-width="1"/>
+  </g>
+  <g>
+    <line x1="19" y1="276" x2="29" y2="276" stroke="#f1ece1" stroke-width="1"/>
+    <line x1="24" y1="271" x2="24" y2="281" stroke="#f1ece1" stroke-width="1"/>
+  </g>
+  <g>
+    <line x1="771" y1="276" x2="781" y2="276" stroke="#f1ece1" stroke-width="1"/>
+    <line x1="776" y1="271" x2="776" y2="281" stroke="#f1ece1" stroke-width="1"/>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="10" letter-spacing="2" fill="#a6b7b4">
+    <text x="36" y="42">FIG. 01   /   CONTROL LOOP</text>
+    <text x="764" y="42" text-anchor="end">@AERORAKAN</text>
+  </g>
+  <g transform="translate(16 34) scale(.8)"><circle cx="480" cy="104" r="67" fill="none" stroke="#53615e" stroke-width="2"/>
+<circle cx="480" cy="104" r="39" fill="none" stroke="#53615e" stroke-width="2"/>
+<path d="M120 108H257L279 83L296 126L321 108H415M545 108H643L673 94L704 115L724 108H840" fill="none" stroke="#b6c7bf" stroke-width="2.25" stroke-linecap="round"/>
+<path d="M120 108V167H840V108M840 108V47H120V108" fill="none" stroke="#53615e" stroke-width="1.6" stroke-dasharray="4 9"/>
+<circle cx="120" cy="108" r="7" fill="#171A1C" stroke="#b6c7bf" stroke-width="2"/>
+<circle cx="840" cy="108" r="7" fill="#b6c7bf" stroke="none" stroke-width="1"/>
+<path d="M21 0 L-3 -6 L-13 -21 L-19 -21 L-14 -6 L-27 -5 L-34 -11 L-38 -11 L-35 0 L-38 11 L-34 11 L-27 5 L-14 6 L-19 21 L-13 21 L-3 6 Z" fill="#f1ece1" transform="translate(480 96) rotate(-90) scale(.94)"/><circle cx="480" cy="104" r="50" fill="none" stroke="#b6c7bf" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 139"><animateTransform attributeName="transform" type="rotate" from="0 480 104" to="360 480 104" dur="12s" repeatCount="indefinite"/></circle></g>
+  <text x="400" y="220" text-anchor="middle" fill="#f1ece1" font-family="Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="500" letter-spacing="2">Rakan Alshehri</text>
+  <text x="400" y="246" text-anchor="middle" fill="#d0d1d2" fill-opacity=".72" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing=".7">Aerospace Engineering Student</text>
 </svg>
