@@ -1,0 +1,19 @@
+{
+  "name": "Rakan Alshehri",
+  "title": "Aerospace Engineering Student",
+  "role": "Aerospace Student",
+  "note": "I build things.",
+  "github": "AeroRakan",
+  "linkedin": "https://www.linkedin.com/in/engrakan/",
+  "skills": ["Python", "FastAPI", "PostgreSQL", "Docker Compose", "Git / GitHub"],
+  "learning": ["MATLAB", "Simulink", "SOLIDWORKS"],
+  "interests": ["Guidance", "Navigation", "Control", "Flight simulation"],
+  "snapshot": {
+    "date": "2026-12-26",
+    "owned_repos": 2,
+    "month_commits": 5,
+    "followers": 2,
+    "following": 1,
+    "last_year_contributions": 15
+  }
+}
