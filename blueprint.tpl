@@ -44,7 +44,7 @@
     <line x1="776" y1="271" x2="776" y2="281" stroke="#f1ece1" stroke-width="1"/>
   </g>
 
-  <g font-family="ui-monospace, Menlo, monospace" font-size="10" letter-spacing="2" fill="#a6b7b4">
+  <g font-family="ui-monospace, monospace" font-size="10" letter-spacing="2" fill="#a6b7b4">
     <text x="36" y="42">FIG. 01   /   CONTROL LOOP</text>
     <text x="764" y="42" text-anchor="end">@$handle</text>
   </g>
@@ -55,8 +55,8 @@
 <circle cx="120" cy="108" r="7" fill="#171A1C" stroke="#b6c7bf" stroke-width="2"/>
 <circle cx="840" cy="108" r="7" fill="#b6c7bf" stroke="none" stroke-width="1"/>
 <path d="M21 0 L-3 -6 L-13 -21 L-19 -21 L-14 -6 L-27 -5 L-34 -11 L-38 -11 L-35 0 L-38 11 L-34 11 L-27 5 L-14 6 L-19 21 L-13 21 L-3 6 Z" fill="#f1ece1" transform="translate(480 96) rotate(-90) scale(.94)"/><circle cx="480" cy="104" r="50" fill="none" stroke="#b6c7bf" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 139"><animateTransform attributeName="transform" type="rotate" from="0 480 104" to="360 480 104" dur="12s" repeatCount="indefinite"/></circle></g>
-  <text x="400" y="220" text-anchor="middle" fill="#f1ece1" font-family="Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="500" letter-spacing="2">$name</text>
-  <text x="400" y="246" text-anchor="middle" fill="#d0d1d2" fill-opacity=".72" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing=".7">$title</text>
+  <text x="400" y="220" text-anchor="middle" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="27" font-weight="500" letter-spacing="2">$name</text>
+  <text x="400" y="246" text-anchor="middle" fill="#d0d1d2" fill-opacity=".72" font-family="ui-monospace, monospace" font-size="14" letter-spacing=".7">$title</text>
 </svg>
 <!-- sheet -->
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
@@ -131,35 +131,26 @@
     </g>
   </g>
 
-  <!-- PROPERTIES panel (role / org / loc / type) -->
+  <!-- PROPERTIES panel (role / org / loc) -->
   <g>
     <rect x="492" y="64" width="272" height="164" fill="none" stroke="#f1ece1" stroke-width="1" stroke-opacity="0.7"/>
     <rect x="504" y="57" width="88" height="14" fill="#0b2418" stroke="#f1ece1" stroke-width="1" stroke-opacity="0.7"/>
     <text x="548" y="67" text-anchor="middle" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">PROPERTIES</text>
-    <g>
-      <text x="504" y="109.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">ROLE</text>
-      <text x="576" y="109.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">$role</text>
-      <line x1="500" y1="123" x2="756" y2="123" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.4"/>
-      <line x1="568" y1="88" x2="568" y2="123" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
+    <g font-family="ui-monospace, monospace">
+      <text x="502" y="85" fill="#7d9fc4" font-size="10" letter-spacing="1.4">ROLE</text>
+      <text x="502" y="103" fill="#f1ece1" font-size="12" letter-spacing=".7">$role</text>
     </g>
-  <g>
-      <text x="504" y="144.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">ORG</text>
-      <text x="576" y="144.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">KAU</text>
-      <line x1="500" y1="158" x2="756" y2="158" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.4"/>
-      <line x1="568" y1="123" x2="568" y2="158" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
+    <path d="M500 115H756" stroke="#7d9fc4" stroke-opacity=".4" stroke-width=".5"/>
+    <g font-family="ui-monospace, monospace">
+      <text x="502" y="131" fill="#7d9fc4" font-size="10" letter-spacing="1.4">ORG</text>
+      <text x="502" y="149" fill="#f1ece1" font-size="12" letter-spacing=".7">KAU</text>
     </g>
-  <g>
-      <text x="504" y="179.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">LOC</text>
-      <text x="576" y="179.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">JED</text>
-      <line x1="500" y1="193" x2="756" y2="193" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.4"/>
-      <line x1="568" y1="158" x2="568" y2="193" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
+    <path d="M500 161H756" stroke="#7d9fc4" stroke-opacity=".4" stroke-width=".5"/>
+    <g font-family="ui-monospace, monospace">
+      <text x="502" y="177" fill="#7d9fc4" font-size="10" letter-spacing="1.4">LOC</text>
+      <text x="502" y="195" fill="#f1ece1" font-size="12" letter-spacing=".7">$location</text>
     </g>
-  <g>
-      <text x="504" y="214.5" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">TYPE</text>
-      <text x="576" y="214.5" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">PERSON</text>
-      
-      <line x1="568" y1="193" x2="568" y2="228" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.35"/>
-    </g>
+
   </g>
 
   <!-- Title block -->
@@ -223,18 +214,18 @@
 
   <!-- Title strip -->
   <line x1="32" y1="52" x2="768" y2="52" stroke="#7d9fc4" stroke-width="0.6" stroke-opacity="0.55"/>
-  <text x="38" y="46" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2.2">PARTS LIST — TOOLS &amp; LEARNING</text>
+  <text x="38" y="46" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2.2">PARTS LIST — TOOLS &amp; SKILLS</text>
   <text x="762" y="46" text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">SHEET 03 / 05 · QTY $qty</text>
 
   <!-- BOM table -->
   <g>
     <text x="42" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REF</text>
-    <text x="72" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">PROJECT TOOLS</text>
+    <text x="72" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">CORE TOOLS</text>
     <line x1="36" y1="88" x2="391" y2="88" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.55"/>
   </g>
   <g>
     <text x="415" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REF</text>
-    <text x="445" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">LEARNING</text>
+    <text x="445" y="82" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">DEVELOPING</text>
     <line x1="409" y1="88" x2="764" y2="88" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.55"/>
   </g>
   $rows
@@ -430,7 +421,7 @@
   </g>
 
   <!-- Top strip -->
-  <text x="36" y="40" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">FIG. 03    REFERENCES · CERTIFICATION</text>
+  <text x="36" y="40" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">FIG. 05    REFERENCES</text>
   <g transform="translate(764 36)">
     <text text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">SHEET 05 / 05</text>
     <circle class="live" cx="6" cy="-3" r="2" fill="#ffffff" opacity="0.85"/>
@@ -452,40 +443,18 @@
       <text x="196" y="92" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.8">CONTROL LOOP</text>
       <text x="466" y="92" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="11" letter-spacing="0.8">R.A.</text>
 
-  <!-- REFERENCES section -->
-  
-    <text x="48" y="132" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4">REFERENCES</text>
-    <line x1="36" y1="138" x2="516" y2="138" stroke="#7d9fc4" stroke-width="0.5" stroke-opacity="0.45"/>
-  
-  <g>
-      <text x="48" y="150" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">REF. 01</text>
-      <text x="124" y="150" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">GITHUB</text>
-      <text x="236" y="150" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.5">github.com/$github</text>
-    </g>
-  <g>
-      <text x="48" y="170" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">REF. 02</text>
-      <text x="124" y="170" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">LINKEDIN</text>
-      <text x="236" y="170" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.5">$slug</text>
-    </g>
-  <g>
-      <text x="48" y="190" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">REF. 03</text>
-      <text x="124" y="190" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">AFFILIATION</text>
-      <text x="236" y="190" fill="#f1ece1" font-family="ui-monospace, monospace" font-size="12" letter-spacing="0.5">KAU</text>
-    </g>
-  
-  
-
+  <g font-family="ui-monospace, monospace">
+    <text x="46" y="149" fill="#7d9fc4" font-size="10" letter-spacing="1.4">REF. 03   /   WEBSITE</text>
+    <path d="M36 159H516" stroke="#7d9fc4" stroke-width=".6" opacity=".55"/>
+    <text x="46" y="184" fill="#f1ece1" font-size="13" letter-spacing="1">$site</text>
+  </g>
   <!-- APPROVED stamp -->
   <g class="stamp-pulse"><g class="stamp" transform="translate(640 144) rotate(-5)">
     <circle cx="0" cy="0" r="56" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-opacity="0.85"/>
     <circle cx="0" cy="0" r="44" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="3 3"/>
-    <!-- Top arc label "CERTIFIED" using a curved path -->
-    <path id="stamp-top-arc" d="M -46 0 A 46 46 0 0 1 46 0" fill="none"/>
-    <text font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.6" fill="#ffffff">
-      <textPath href="#stamp-top-arc" startOffset="50%" text-anchor="middle">CERTIFIED ENGINEER</textPath>
-    </text>
+    <text x="0" y="-21" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#b3d5bf">STUDENT</text>
     <!-- Center stack: APPROVED, line, rev -->
-    <text x="0" y="0" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.6">APPROVED</text>
+    <text x="0" y="0" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing=".4">@$handle</text>
     <line x1="-30" y1="8" x2="30" y2="8" stroke="#ffffff" stroke-width="1" stroke-opacity="0.7"/>
     <text x="0" y="24" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.5">REV 1.0</text>
   </g></g>
