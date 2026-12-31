@@ -46,7 +46,7 @@
   </g>
 
   <!-- Top strip -->
-  <text x="36" y="40" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">FIG. 04    GITHUB ACTIVITY  ·  @AeroRakan</text>
+  <text x="36" y="40" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">FIG. 04    GITHUB ACTIVITY  ·  @aerokano</text>
   <g transform="translate(764 36)">
     <text text-anchor="end" fill="#7d9fc4" font-family="ui-monospace, monospace" font-size="10" letter-spacing="2">SHEET 04 / 05</text>
     <circle class="live" cx="6" cy="-3" r="2" fill="#ffffff" opacity="0.85"/>
