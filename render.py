@@ -36,7 +36,7 @@ values = {k:escape(str(v)) for k,v in {**cfg, **stats}.items()}
 site = cfg.get('website','')
 if site and not re.fullmatch(r'https://[a-zA-Z0-9./_-]+',site):
     raise ValueError('Use an HTTPS website URL')
-values.update(location=values['location'].upper(), site=escape(site.removeprefix('https://') or '......'), handle=values['github'].upper(), role=values['role'].upper(),
+values.update(location=values['location'].upper(), site=escape(site.removeprefix('https://') or '......'), handle=values['github'], role=values['role'].upper(),
               slug='in/'+linkedin.rstrip('/').split('/')[-1], qty=f'{number:02}',
               rows='\n'.join(rows), topics='\n'.join(topics),
               month=date.fromisoformat(stats['date']).strftime('%b %Y').upper(),
